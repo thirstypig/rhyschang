@@ -6,3 +6,6 @@
 # Cross-project port registry: kept on disk, never published (names private projects).
 # Synced from ~/Projects/MASTER-PORTS.md by ~/Projects/sync-master-ports.sh.
 MASTER-PORTS.md
+
+# Local secrets (none are used today; guard added 2026-11-30)
+.env
